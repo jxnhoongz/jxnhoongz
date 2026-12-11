@@ -8,13 +8,13 @@
 
 <a href="https://github.com/jxnhoongz">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=900&color=A78BFA&center=true&vCenter=true&width=620&height=70&lines=Hey%2C+I'm+Jin+Hong+%F0%9F%91%8B;Polyglot+builder+%E2%80%94+I+like+shipping;Android+%C2%B7+Web+%C2%B7+Games+%C2%B7+AI+agents"
-    alt="Hey, I'm Jin Hong — polyglot builder: Android, Web, Games, AI agents"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=900&color=A78BFA&center=true&vCenter=true&width=620&height=70&lines=Hey%2C+I'm+Jin+Hong+%F0%9F%91%8B;I+make+games+for+the+browser;3D+%C2%B7+Godot+%C2%B7+Web+%C2%B7+AI+agents"
+    alt="Hey, I'm Jin Hong — I make games for the browser: 3D, Godot, Web, AI agents"
   />
 </a>
 
 <p>
-  <em>Java &amp; Spring · TypeScript &amp; Next.js · Flutter · Python · Godot/GDScript</em>
+  <em>TypeScript &amp; Three.js · Next.js · Godot/GDScript · Java &amp; Spring · Python</em>
 </p>
 
 <p>
@@ -31,19 +31,20 @@
 
 ```ts
 const jxn = {
-  role:        "Full-stack builder & tinkerer",
-  building:    ["agentic dev workflows", "small games", "web + mobile apps"],
-  languages:   ["Java", "TypeScript", "Go", "Python", "Dart", "GDScript"],
-  stack:       ["Spring Boot", "Vue", "Next.js", "Astro", "Flutter", "Godot"],
-  currently:   "exploring how far AI agents can take software dev",
+  role:        "Game dev & full-stack builder",
+  building:    ["3D browser games", "Godot games", "agent-driven dev workflows"],
+  languages:   ["TypeScript", "GDScript", "Java", "Go", "Python", "Dart"],
+  stack:       ["Three.js", "Next.js", "Godot", "Vue", "Spring Boot", "Flutter"],
+  currently:   "running a team of AI agents to ship games",
   philosophy:  "fix the problem, not the symptom",
 };
 ```
 
-- 🎮 &nbsp;Building games in **Godot** — a Feeding Frenzy clone and a **Weiqi (Go)** engine
-- 🤖 &nbsp;Deep into **agentic development** — Claude Code + the `superpowers` methodology
-- 🧠 &nbsp;Side quests in **Python** (cognitive-science experiments) and **Flutter** e-commerce
-- 💬 &nbsp;Ask me about **Android**, **Next.js**, or **game dev**
+- 🎮 &nbsp;Shipping **HTML5 games** for a web games portal: a 3D voxel action roguelite, puzzles, arcade. Mobile-first, Khmer + English
+- 🕹️ &nbsp;**Godot** side projects: survivor-likes and roguelites with pixel art
+- 🤖 &nbsp;**Agentic development**: Claude Code orchestrating subagents, AI concept art, generated music and SFX
+- 🧠 &nbsp;Side quests in **Python** (cognitive-science experiments)
+- 💬 &nbsp;Ask me about **game feel**, **Three.js**, **Godot**, or **AI dev workflows**
 
 ---
 
@@ -75,6 +76,9 @@ const jxn = {
 **Engines, Tools &amp; Platforms**
 
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -85,15 +89,11 @@ const jxn = {
 
 ---
 
-### 📊 GitHub Stats
+### 🔥 Streak
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=jxnhoongz&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=22D3EE&text_color=808890" alt="jxnhoongz GitHub stats" />
-&nbsp;
 <img height="170" src="https://streak-stats.demolab.com/?user=jxnhoongz&hide_border=true&background=00000000&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=808890&dates=6B7280&currStreakNum=A0A8B0&sideNums=A0A8B0&dayLabels=808890" alt="jxnhoongz streak" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jxnhoongz&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=808890" alt="Top languages" />
 
 </div>
 
@@ -116,10 +116,6 @@ const jxn = {
 ---
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jxnhoongz&bg_color=00000000&color=A78BFA&line=22D3EE&point=A0A8B0&area=true&area_color=A78BFA&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
-
-<br/>
 
 <i>“fix the problem, not the symptom.”</i>
 
